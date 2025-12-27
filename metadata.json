@@ -1,0 +1,9 @@
+{
+  "name": "Nova AI",
+  "description": "An advanced, Siri-replacement AI assistant featuring voice processing, task automation, and professional image/video creation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
