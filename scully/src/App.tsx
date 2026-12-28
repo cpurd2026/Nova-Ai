@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUp, AudioLines, Check, FileText, Globe2, Menu, Mic, Paperclip, Plus, Sparkles, Volume2, VolumeX, X } from 'lucide-react';
+import { ArrowUp, AudioLines, FileText, Globe2, Mic, Paperclip, Plus, Sparkles, Volume2, VolumeX, X } from 'lucide-react';
 
 type Attachment = { name: string; type: string; data: string };
 type Message = { role: 'user' | 'assistant'; content: string; files?: string[] };
